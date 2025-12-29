@@ -1,0 +1,10 @@
+[package]
+edition = "2024"
+name = "leave-sigpipe-alone"
+version = "0.1.0"
+description = "Stops the Rust standard library from changing `SIGPIPE` disposition."
+homepage = "https://github.com/Enselic/leave-sigpipe-alone"
+documentation = "https://docs.rs/leave-sigpipe-alone"
+readme = "README.md"
+license = "MIT"
+repository = "https://github.com/Enselic/leave-sigpipe-alone"
