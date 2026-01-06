@@ -15,7 +15,7 @@ This crate is tiny and easily audited with the following command [^1]:
 
 ```sh
 curl -H "User-Agent: $USER at $HOST" \
-     -L https://crates.io/api/v1/crates/broken-pipe-kills/0.2.0/download |
+     -L https://crates.io/api/v1/crates/leave-sigpipe-alone/0.1.0/download |
 tar --extract --gzip --to-stdout |
 less
 ```
